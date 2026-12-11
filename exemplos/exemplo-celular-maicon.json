@@ -1,0 +1,106 @@
+{
+ "app": "casa-em-dia",
+ "versao": 1,
+ "exportadoEm": "2026-12-10T22:00:00.000Z",
+ "de": "Maicon",
+ "dados": {
+  "gastos": [
+   {
+    "id": "g-comum",
+    "criadoEm": 1000,
+    "editadoEm": 2000,
+    "excluido": false,
+    "tipo": "saida",
+    "valor": 41260,
+    "descricao": "Compra do mês",
+    "categoria": "mercado",
+    "data": "2026-12-03",
+    "quem": "ambos"
+   },
+   {
+    "id": "g-maicon",
+    "criadoEm": 1000,
+    "editadoEm": 3100,
+    "excluido": false,
+    "tipo": "saida",
+    "valor": 9000,
+    "descricao": "Gasolina",
+    "categoria": "transporte",
+    "data": "2026-12-07",
+    "quem": "maicon"
+   },
+   {
+    "lixo": true
+   }
+  ],
+  "assinaturas": [
+   {
+    "id": "a-stream",
+    "criadoEm": 1000,
+    "editadoEm": 4000,
+    "excluido": false,
+    "nome": "Streaming",
+    "valor": 6290,
+    "dia": 15,
+    "cartao": "Nubank",
+    "quem": "juan",
+    "ativa": true
+   }
+  ],
+  "lista": [
+   {
+    "id": "l-cafe",
+    "criadoEm": 1000,
+    "editadoEm": 1500,
+    "excluido": false,
+    "nome": "Cafe",
+    "qtd": "1",
+    "grupo": "mercado",
+    "comprado": false
+   },
+   {
+    "id": "l-detergente",
+    "criadoEm": 1000,
+    "editadoEm": 2000,
+    "excluido": false,
+    "nome": "Detergente",
+    "qtd": "",
+    "grupo": "limpeza",
+    "comprado": false
+   }
+  ],
+  "sonhos": [
+   {
+    "id": "s-viagem",
+    "criadoEm": 1000,
+    "editadoEm": 2000,
+    "excluido": false,
+    "nome": "Viagem",
+    "meta": 800000,
+    "cor": "#F5C84A"
+   }
+  ],
+  "depositos": [
+   {
+    "id": "d-1",
+    "criadoEm": 1000,
+    "editadoEm": 2000,
+    "excluido": false,
+    "sonhoId": "s-viagem",
+    "valor": 150000,
+    "data": "2026-11-01",
+    "quem": "ambos"
+   },
+   {
+    "id": "d-2",
+    "criadoEm": 1000,
+    "editadoEm": 3500,
+    "excluido": false,
+    "sonhoId": "s-viagem",
+    "valor": 120000,
+    "data": "2026-12-01",
+    "quem": "maicon"
+   }
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "app": "casa-em-dia",
+ "versao": 1,
+ "exportadoEm": "2026-12-10T22:00:00.000Z",
+ "de": "Juan",
+ "dados": {
+  "gastos": [
+   {
+    "id": "g-comum",
+    "criadoEm": 1000,
+    "editadoEm": 2000,
+    "excluido": false,
+    "tipo": "saida",
+    "valor": 41260,
+    "descricao": "Compra do mês",
+    "categoria": "mercado",
+    "data": "2026-12-03",
+    "quem": "ambos"
+   },
+   {
+    "id": "g-juan",
+    "criadoEm": 1000,
+    "editadoEm": 3000,
+    "excluido": false,
+    "tipo": "saida",
+    "valor": 6450,
+    "descricao": "Pizza",
+    "categoria": "alimentacao",
+    "data": "2026-12-08",
+    "quem": "juan"
+   }
+  ],
+  "assinaturas": [
+   {
+    "id": "a-stream",
+    "criadoEm": 1000,
+    "editadoEm": 2500,
+    "excluido": false,
+    "nome": "Streaming",
+    "valor": 5590,
+    "dia": 15,
+    "cartao": "Nubank",
+    "quem": "juan",
+    "ativa": true
+   }
+  ],
+  "lista": [
+   {
+    "id": "l-cafe",
+    "criadoEm": 1000,
+    "editadoEm": 2000,
+    "excluido": false,
+    "nome": "Café",
+    "qtd": "2",
+    "grupo": "mercado",
+    "comprado": false
+   },
+   {
+    "id": "l-detergente",
+    "criadoEm": 1000,
+    "editadoEm": 5000,
+    "excluido": true,
+    "nome": "Detergente",
+    "qtd": "",
+    "grupo": "limpeza",
+    "comprado": false
+   }
+  ],
+  "sonhos": [
+   {
+    "id": "s-viagem",
+    "criadoEm": 1000,
+    "editadoEm": 2000,
+    "excluido": false,
+    "nome": "Viagem",
+    "meta": 800000,
+    "cor": "#F5C84A"
+   }
+  ],
+  "depositos": [
+   {
+    "id": "d-1",
+    "criadoEm": 1000,
+    "editadoEm": 2000,
+    "excluido": false,
+    "sonhoId": "s-viagem",
+    "valor": 150000,
+    "data": "2026-11-01",
+    "quem": "ambos"
+   }
+  ]
+ }
+}
